@@ -3,6 +3,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import CustomCursor from '@/components/CustomCursor';
 import BackToTop from '@/components/BackToTop';
+import ExperienceSection from '@/components/ExperienceSection';
+import AchievementsSection from '@/components/AchievementsSection';
 
 const skillCategories = [
   {
@@ -23,7 +25,7 @@ const skillCategories = [
       { name: "FastAPI", level: 72 },
       { name: "TensorFlow", level: 75 },
       { name: "PyTorch", level: 73 },
-      
+
       { name: "Pandas", level: 80 },
     ],
   },
@@ -70,15 +72,29 @@ const skillCategories = [
 const profiles = [
   {
     name: "LeetCode",
-    username: "sriya_codes",
-    tagline: "Sharpening DSA skills one problem at a time",
-    url: "https://leetcode.com/u/sriya_codes/",
+    username: "SriyaShanku645",
+    tagline: "Sharpening DSA skills and problem solving",
+    url: "https://leetcode.com/u/SriyaShanku645/",
     icon: "⚡",
+  },
+  {
+    name: "HackerRank",
+    username: "sriyashanku",
+    tagline: "Solving coding challenges and algorithmic problems",
+    url: "https://www.hackerrank.com/profile/sriyashanku",
+    icon: "🎯",
+  },
+  {
+    name: "GitHub",
+    username: "SriyaShanku",
+    tagline: "Building intelligent systems & open-source projects",
+    url: "https://github.com/SriyaShanku",
+    icon: "🐙",
   },
   {
     name: "GeeksForGeeks",
     username: "sriyascyvs",
-    tagline: "Practising algorithms and CS fundamentals",
+    tagline: "Practicing algorithms and CS fundamentals",
     url: "https://www.geeksforgeeks.org/profile/sriyascyvs",
     icon: "💻",
   },
@@ -201,14 +217,16 @@ const ResumePage = () => {
               <h2 className="font-serif text-5xl md:text-6xl font-light text-foreground">Problem Solving</h2>
               <div className="w-24 h-0.5 bg-gradient-to-r from-primary to-gold mx-auto mt-3" />
             </div>
-            <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-[1400px] mx-auto">
               {profiles.map(p => (
-                <div key={p.name} className="glass-card-blush rounded-2xl p-8 hover:border-gold/40 hover:shadow-lg hover:shadow-gold/10 transition-all duration-300 text-center space-y-4">
-                  <span className="text-5xl block">{p.icon}</span>
-                  <h3 className="font-serif text-3xl font-semibold text-foreground">{p.name}</h3>
-                  <p className="font-sans text-sm text-muted-foreground">@{p.username}</p>
-                  <p className="font-sans text-muted-foreground">{p.tagline}</p>
-                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-shimmer inline-flex items-center px-6 py-2.5 rounded-full bg-gold text-foreground font-sans font-medium hover:bg-gold/90 transition-colors">
+                <div key={p.name} className="glass-card-blush rounded-3xl p-8 hover:border-gold/40 hover:shadow-xl hover:shadow-gold/15 transition-all duration-300 text-center space-y-5 flex flex-col justify-between min-h-[340px]">
+                  <div className="space-y-4">
+                    <span className="text-6xl block">{p.icon}</span>
+                    <h3 className="font-serif text-3xl font-semibold text-foreground">{p.name}</h3>
+                    <p className="font-sans text-base text-muted-foreground">@{p.username}</p>
+                    <p className="font-sans text-base md:text-lg text-muted-foreground leading-snug">{p.tagline}</p>
+                  </div>
+                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="btn-shimmer inline-flex items-center justify-center px-7 py-3 rounded-full bg-gold text-foreground font-sans font-semibold text-base hover:bg-gold/90 transition-colors mt-3">
                     Visit Profile →
                   </a>
                 </div>
@@ -218,39 +236,10 @@ const ResumePage = () => {
         </section>
 
         {/* Experience */}
-        <section className="py-24 bg-cream relative">
-          <div className="section-fade max-w-7xl mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="font-serif text-5xl md:text-6xl font-light text-foreground">Experience</h2>
-              <div className="w-24 h-0.5 bg-gradient-to-r from-primary to-gold mx-auto mt-3" />
-            </div>
-            <div className="max-w-2xl mx-auto">
-              <div className="glass-card rounded-2xl p-10 text-center space-y-5">
-                <span className="text-5xl">🚀</span>
-                <h3 className="font-serif text-3xl font-semibold text-foreground">Open to Internships</h3>
-                <p className="font-sans text-lg text-muted-foreground">
-                  Fresher • Eager to learn and contribute
-                </p>
-                <p className="font-sans text-muted-foreground max-w-md mx-auto">
-                  I'm actively looking for internship opportunities in AI/ML, data science, and software development. Let's build something amazing together!
-                </p>
-                <div className="flex flex-col items-center gap-4">
-                  <a href="/contact" className="btn-shimmer inline-flex items-center px-8 py-3 rounded-full border border-primary text-primary font-sans font-medium hover:bg-primary hover:text-primary-foreground transition-colors">
-                    Get In Touch →
-                  </a>
-                  <a
-                    href="/Sriya_Resume.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-shimmer inline-flex items-center px-8 py-3 rounded-full border border-primary text-primary font-sans font-medium hover:bg-primary hover:text-primary-foreground transition-colors"
-                  >
-                    View Resume
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        <ExperienceSection />
+
+        {/* Achievements, Certifications, Leadership */}
+        <AchievementsSection />
       </main>
       <Footer />
       <BackToTop />

@@ -31,7 +31,7 @@ const HeroSection = () => {
   }, [text, deleting, roleIndex]);
 
   return (
-    <section className="min-h-screen flex items-center justify-center relative overflow-hidden bg-cream">
+    <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-cream">
       <div className="absolute top-1/4 right-1/4 w-[600px] h-[600px] rounded-full bg-accent/60 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 left-1/4 w-[400px] h-[400px] rounded-full bg-blush/40 blur-[100px] pointer-events-none" />
       <Particles />
@@ -57,7 +57,7 @@ const HeroSection = () => {
             <Link to="/projects" className="btn-shimmer inline-flex items-center px-6 py-3 rounded-full border border-primary text-primary font-sans font-medium hover:bg-primary hover:text-primary-foreground transition-colors">
               View My Work
             </Link>
-            <a href="/Sriya_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-shimmer inline-flex items-center px-6 py-3 rounded-full border border-primary/40 text-foreground font-sans font-medium hover:border-gold hover:text-gold transition-colors">
+            <a href="/sriya-portfolio/Sriya_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn-shimmer inline-flex items-center px-6 py-3 rounded-full border border-primary/40 text-foreground font-sans font-medium hover:border-gold hover:text-gold transition-colors">
               View Resume
             </a>
             <Link to="/contact" className="btn-shimmer inline-flex items-center px-6 py-3 rounded-full border border-primary/40 text-foreground font-sans font-medium hover:border-gold hover:text-gold transition-colors">

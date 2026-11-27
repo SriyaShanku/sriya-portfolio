@@ -2,6 +2,13 @@ import { useEffect } from 'react';
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
 import AboutSection from '@/components/AboutSection';
+import ProjectsSection from '@/components/ProjectsSection';
+import EducationSection from '@/components/EducationSection';
+import SkillsSection from '@/components/SkillsSection';
+import CodingProfilesSection from '@/components/CodingProfilesSection';
+import ExperienceSection from '@/components/ExperienceSection';
+import AchievementsSection from '@/components/AchievementsSection';
+import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
 import CustomCursor from '@/components/CustomCursor';
 import BackToTop from '@/components/BackToTop';
@@ -25,6 +32,15 @@ const Index = () => {
       <main>
         <HeroSection />
         <AboutSection />
+        <ProjectsSection />
+        <div id="resume">
+          <EducationSection />
+          <SkillsSection />
+          <CodingProfilesSection />
+          <ExperienceSection />
+          <AchievementsSection />
+        </div>
+        <ContactSection />
       </main>
       <Footer />
       <BackToTop />

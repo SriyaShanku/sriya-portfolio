@@ -10,9 +10,10 @@ const Footer = () => {
         </h3>
         <div className="flex justify-center gap-8 font-sans text-sm text-muted-foreground">
           {[
-            { label: 'About', to: '/about' },
+            { label: 'About', to: '/#about' },
             { label: 'Projects', to: '/projects' },
             { label: 'Skills', to: '/skills' },
+            { label: 'Resume', to: '/resume' },
             { label: 'Contact', to: '/contact' },
           ].map(l => (
             <Link key={l.label} to={l.to} className="hover:text-primary transition-colors">
@@ -28,7 +29,7 @@ const Footer = () => {
           <div className="flex justify-center gap-5">
             <a href="mailto:sriyashanku@gmail.com" className="text-muted-foreground hover:text-primary transition-colors"><Mail className="w-5 h-5" /></a>
             <a href="https://www.linkedin.com/in/sriya-shanku/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Linkedin className="w-5 h-5" /></a>
-            <a href="https://github.com/sriyaShanku" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Github className="w-5 h-5" /></a>
+            <a href="https://github.com/SriyaShanku" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors"><Github className="w-5 h-5" /></a>
           </div>
         </div>
 

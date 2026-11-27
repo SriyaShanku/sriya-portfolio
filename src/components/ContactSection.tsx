@@ -123,7 +123,7 @@ const ContactSection = () => {
               <Linkedin className="w-5 h-5 group-hover:text-gold" />
               LinkedIn
             </a>
-            <a href="https://github.com/sriyaShanku" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-primary-foreground/80 hover:text-gold transition-colors font-sans text-lg group">
+            <a href="https://github.com/SriyaShanku" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 text-primary-foreground/80 hover:text-gold transition-colors font-sans text-lg group">
               <Github className="w-5 h-5 group-hover:text-gold" />
               GitHub
             </a>
